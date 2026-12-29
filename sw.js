@@ -1,5 +1,5 @@
 // Offline copy of the app. VERSION is filled in by tools/web.py; a new version replaces the old one at the next opening.
-const VERSION='71e93df83d08',NAME='kemia-szobeli-'+VERSION,FILES=['manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
+const VERSION='c3ce17ce1625',NAME='kemia-szobeli-'+VERSION,FILES=['manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
 const PAGE=new URL('./',self.location).href;
 self.addEventListener('install',e=>e.waitUntil((async()=>{
   const r=await fetch(PAGE+'?v='+VERSION,{cache:'reload'});
